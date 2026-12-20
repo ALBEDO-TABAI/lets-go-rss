@@ -218,4 +218,6 @@ python3 scripts/lets_go_rss.py --update
 
 ## License
 
-MIT
+[MITNC-1.0](LICENSE)
+
+See [third-party notices](THIRD_PARTY_NOTICES.md) for contributions that retain their original MIT terms.
